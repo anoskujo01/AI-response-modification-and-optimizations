@@ -1,0 +1,2 @@
+GROQ_API_KEY ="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"
+HF_API_KEY ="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"
